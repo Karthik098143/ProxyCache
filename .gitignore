@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Runtime Data
+data/cache/*
+!data/cache/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/proxy_status.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

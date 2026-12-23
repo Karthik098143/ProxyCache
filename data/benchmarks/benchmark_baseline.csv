@@ -1,0 +1,25 @@
+category,scenario,payload_label,payload_bytes,concurrency,total_requests,succeeded_requests,success_rate_pct,total_duration_sec,rps,avg_ms,p50_ms,p95_ms,origin_requests,origin_bytes_transferred,client_bytes_returned,cache_hit_ratio_pct,bandwidth_saved_bytes,bandwidth_savings_pct,notes
+payload_latency,direct_origin,small_1kb,1024,1,30,30,100.0,0.0759,395.18,2.521,1.99,2.483,30,35460,35460,0.0,0,0.0,
+payload_latency,proxy_miss,small_1kb,1024,1,30,30,100.0,3.3416,8.98,111.371,106.705,138.215,30,35460,36540,0.0,0,0.0,
+payload_latency,proxy_hit,small_1kb,1024,1,30,30,100.0,2.6311,11.4,87.698,84.686,103.752,0,0,36750,100.0,36750,100.0,
+payload_latency,proxy_etag_revalidated,small_1kb,1024,1,30,30,100.0,3.5989,8.34,104.873,101.027,133.452,30,3180,36750,0.0,33570,91.35,REVALIDATED 304 reuses body from cache while counting origin header bytes
+payload_latency,direct_origin,medium_64kb,65536,1,30,30,100.0,0.0734,408.93,2.436,2.187,4.096,30,1970910,1970910,0.0,0,0.0,
+payload_latency,proxy_miss,medium_64kb,65536,1,30,30,100.0,2.9621,10.13,98.721,98.35,106.239,30,1970910,1971990,0.0,0,0.0,
+payload_latency,proxy_hit,medium_64kb,65536,1,30,30,100.0,2.4262,12.36,80.866,80.878,90.221,0,0,1972200,100.0,1972200,100.0,
+payload_latency,proxy_etag_revalidated,medium_64kb,65536,1,30,30,100.0,3.3027,9.08,95.643,94.3,102.743,30,3240,1972200,0.0,1968960,99.84,REVALIDATED 304 reuses body from cache while counting origin header bytes
+payload_latency,direct_origin,large_512kb,524288,1,15,15,100.0,0.0868,172.73,5.778,5.574,7.336,15,7866750,7866750,0.0,0,0.0,
+payload_latency,proxy_miss,large_512kb,524288,1,15,15,100.0,1.5199,9.87,101.313,99.876,112.527,15,7866750,7867290,0.0,0,0.0,
+payload_latency,proxy_hit,large_512kb,524288,1,15,15,100.0,1.1849,12.66,78.98,78.101,81.019,0,0,7867395,100.0,7867395,100.0,
+payload_latency,proxy_etag_revalidated,large_512kb,524288,1,15,15,100.0,1.5378,9.75,89.119,88.368,96.026,15,1620,7867395,0.0,7865775,99.98,REVALIDATED 304 reuses body from cache while counting origin header bytes
+concurrency_http,concurrent_cache_hit,medium_64kb,65536,1,60,60,100.0,4.2643,14.07,71.015,70.495,77.547,0,0,3944400,100.0,3944400,100.0,
+concurrency_http,concurrent_cache_miss,medium_64kb,65536,1,60,60,100.0,5.4629,10.98,90.991,90.271,103.099,60,3941820,3943980,0.0,0,0.0,
+concurrency_http,concurrent_cache_hit,medium_64kb,65536,5,60,60,100.0,4.3792,13.7,364.012,360.574,394.104,0,0,3944460,100.0,3944460,100.0,
+concurrency_http,concurrent_cache_miss,medium_64kb,65536,5,60,60,100.0,5.4177,11.07,439.002,439.142,474.766,60,3941820,3943980,0.0,0,0.0,
+concurrency_http,concurrent_cache_hit,medium_64kb,65536,10,60,60,100.0,4.4817,13.39,658.704,650.097,834.255,0,0,3944460,100.0,3944460,100.0,
+concurrency_http,concurrent_cache_miss,medium_64kb,65536,10,60,60,100.0,5.515,10.88,869.044,859.433,999.671,60,3941820,3943980,0.0,0,0.0,
+concurrency_http,concurrent_cache_hit,medium_64kb,65536,25,75,75,100.0,5.1277,14.63,1458.566,1617.692,1787.107,0,0,4930575,100.0,4930575,100.0,
+concurrency_http,concurrent_cache_miss,medium_64kb,65536,25,75,75,100.0,7.1595,10.48,2138.187,2341.562,2618.943,75,4927275,4929975,0.0,0,0.0,
+https_connect_tunnel,connect_tunnel_echo_16kb,tunnel_16kb,16384,1,20,20,100.0,0.906,22.08,44.255,45.397,47.721,0,655360,655360,0.0,0,0.0,avg_transfer_ms=0.775ms; opaque end-to-end tunnel (not cached)
+https_connect_tunnel,connect_tunnel_echo_16kb,tunnel_16kb,16384,5,20,20,100.0,0.7987,25.04,193.518,208.024,210.308,0,655360,655360,0.0,0,0.0,avg_transfer_ms=3.928ms; opaque end-to-end tunnel (not cached)
+https_connect_tunnel,connect_tunnel_echo_16kb,tunnel_16kb,16384,10,20,20,100.0,0.866,23.1,370.369,362.087,434.21,0,655360,655360,0.0,0,0.0,avg_transfer_ms=33.96ms; opaque end-to-end tunnel (not cached)
+https_connect_tunnel,connect_tunnel_echo_16kb,tunnel_16kb,16384,25,25,25,100.0,1.1626,21.5,692.922,711.771,936.289,0,819200,819200,0.0,0,0.0,avg_transfer_ms=184.055ms; opaque end-to-end tunnel (not cached)

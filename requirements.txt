@@ -1,0 +1,13 @@
+# ProxyCache - Enterprise Forward HTTP/HTTPS Caching Proxy Server
+# Core UI & Analytics
+streamlit>=1.36.0
+plotly>=5.22.0
+pandas>=2.2.0
+
+# Configuration & Environment
+python-dotenv>=1.0.1
+
+# Testing & QA
+pytest>=8.2.0
+pytest-asyncio>=0.23.7
+requests>=2.31.0

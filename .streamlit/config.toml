@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+port = 8501
+
+[theme]
+base = "dark"
